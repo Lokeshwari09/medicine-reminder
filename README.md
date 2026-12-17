@@ -102,11 +102,11 @@ Created by `npm run seed`:
 
 | Login | Dashboard |
 | --- | --- |
-| https://github.com/Lokeshwari09/medicine-reminder/blob/main/output%20ss/login.png.png | ![Dashboard](screenshots/2-dashboard.png) |
+| https://github.com/Lokeshwari09/medicine-reminder/blob/main/output%20ss/login.png | https://github.com/Lokeshwari09/medicine-reminder/blob/main/output%20ss/dashboard.png |
 
 | Add Medicine | 
 | --- | --- |
-| ![Add](screenshots/3-add-medicine.png) | 
+| https://github.com/Lokeshwari09/medicine-reminder/blob/main/output%20ss/add-medicine.png | 
 
 ## AI usage
 
