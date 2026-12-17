@@ -4,7 +4,7 @@ A web application where each user logs in, adds medicines with a date and time, 
 
 > Learning project only. It is not a medical product. Use sample data only.
 
-**Live application:** _add your link after deployment_
+**Live application:** https://medicine-reminder-app-1reu.onrender.com
 
 ## Features
 
