@@ -104,11 +104,9 @@ Created by `npm run seed`:
 | --- | --- |
 | https://github.com/Lokeshwari09/medicine-reminder/blob/main/output%20ss/login.png.png | ![Dashboard](screenshots/2-dashboard.png) |
 
-| Add Medicine | Edit Medicine |
+| Add Medicine | 
 | --- | --- |
-| ![Add](screenshots/3-add-medicine.png) | ![Edit](screenshots/4-edit-medicine.png) |
-
-![All medicines](screenshots/5-all-medicines.png)
+| ![Add](screenshots/3-add-medicine.png) | 
 
 ## AI usage
 
