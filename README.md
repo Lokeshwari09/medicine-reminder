@@ -100,13 +100,9 @@ Created by `npm run seed`:
 
 ## Screenshots
 
-| Login | Dashboard |
-| --- | --- |
-| https://github.com/Lokeshwari09/medicine-reminder/blob/main/output%20ss/login.png | https://github.com/Lokeshwari09/medicine-reminder/blob/main/output%20ss/dashboard.png |
-
-| Add Medicine | 
-| --- | --- |
-| https://github.com/Lokeshwari09/medicine-reminder/blob/main/output%20ss/add-medicine.png | 
+| Login | Dashboard | Add Medicine |
+| --- | --- | --- |
+| https://github.com/Lokeshwari09/medicine-reminder/blob/main/output%20ss/login.png | https://github.com/Lokeshwari09/medicine-reminder/blob/main/output%20ss/dashboard.png | https://github.com/Lokeshwari09/medicine-reminder/blob/main/output%20ss/add-medicine.png | 
 
 ## AI usage
 
