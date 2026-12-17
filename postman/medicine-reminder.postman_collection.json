@@ -1,0 +1,196 @@
+{
+  "info": {
+    "name": "Medicine Reminder API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "auth": {
+    "type": "bearer",
+    "bearer": [
+      {
+        "key": "token",
+        "value": "{{token}}",
+        "type": "string"
+      }
+    ]
+  },
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "http://localhost:5000/api"
+    },
+    {
+      "key": "token",
+      "value": ""
+    },
+    {
+      "key": "medicineId",
+      "value": ""
+    }
+  ],
+  "item": [
+    {
+      "name": "1 Register",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "url": "{{baseUrl}}/auth/register",
+        "auth": {
+          "type": "noauth"
+        },
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"name\": \"Postman User\",\n  \"email\": \"postman@example.com\",\n  \"password\": \"Test@123\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "const result = pm.response.json();",
+              "if (result.token) pm.collectionVariables.set('token', result.token);"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "2 Login",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "url": "{{baseUrl}}/auth/login",
+        "auth": {
+          "type": "noauth"
+        },
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"email\": \"postman@example.com\",\n  \"password\": \"Test@123\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "const result = pm.response.json();",
+              "if (result.token) pm.collectionVariables.set('token', result.token);"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "3 Add medicine",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "url": "{{baseUrl}}/medicines",
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"name\": \"Sample Tablet\",\n  \"dosage\": \"1 tablet\",\n  \"date\": \"2026-12-16\",\n  \"time\": \"09:00\",\n  \"notes\": \"after food\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "const result = pm.response.json();",
+              "if (result._id) pm.collectionVariables.set('medicineId', result._id);"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "4 Get all medicines",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "{{baseUrl}}/medicines"
+      }
+    },
+    {
+      "name": "5 Get one medicine",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "{{baseUrl}}/medicines/{{medicineId}}"
+      }
+    },
+    {
+      "name": "6 Update medicine",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "url": "{{baseUrl}}/medicines/{{medicineId}}",
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"name\": \"Sample Tablet\",\n  \"dosage\": \"5 ml\",\n  \"date\": \"2026-12-16\",\n  \"time\": \"09:00\",\n  \"notes\": \"after food\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "7 Mark as taken",
+      "request": {
+        "method": "PATCH",
+        "header": [],
+        "url": "{{baseUrl}}/medicines/{{medicineId}}/taken"
+      }
+    },
+    {
+      "name": "8 Delete medicine",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "url": "{{baseUrl}}/medicines/{{medicineId}}"
+      }
+    },
+    {
+      "name": "9 No token (expect 401)",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "{{baseUrl}}/medicines",
+        "auth": {
+          "type": "noauth"
+        }
+      }
+    },
+    {
+      "name": "10 Health",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "{{baseUrl}}/health",
+        "auth": {
+          "type": "noauth"
+        }
+      }
+    }
+  ]
+}
