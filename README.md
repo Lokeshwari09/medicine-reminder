@@ -102,7 +102,7 @@ Created by `npm run seed`:
 
 | Login | Dashboard |
 | --- | --- |
-| ![Login](screenshots/1-login.png) | ![Dashboard](screenshots/2-dashboard.png) |
+| https://github.com/Lokeshwari09/medicine-reminder/blob/main/output%20ss/login.png.png | ![Dashboard](screenshots/2-dashboard.png) |
 
 | Add Medicine | Edit Medicine |
 | --- | --- |
